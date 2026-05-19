@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Locked Arena Shooter</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="frame">
+      <section class="game-shell">
+        <canvas id="game" width="1000" height="1000" aria-label="Top-down shooter game"></canvas>
+
+        <section id="overlay" class="overlay">
+          <div class="card">
+            <p class="eyebrow">Top-down survival shooter</p>
+            <h2 id="menu-title">Main Menu</h2>
+            <p id="menu-copy">
+              Move with WASD / Arrows. Aim with mouse. Hold click to shoot.
+              Collect heal and TNT buffs to survive the swarm.
+            </p>
+            <button id="start" type="button">Start game</button>
+          </div>
+        </section>
+
+        <div class="hud">
+          <div class="stats">
+            <span id="score">Score 0</span>
+            <span id="health">HP 100</span>
+            <button id="restart" type="button">Restart</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
